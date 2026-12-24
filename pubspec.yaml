@@ -5,8 +5,8 @@ homepage: https://github.com/nooralibutt/easy-wallpapers
 repository: https://github.com/nooralibutt/easy-wallpapers
 
 environment:
-  sdk: ^3.10.3
-  flutter: ">=1.17.0"
+  sdk: ^3.0.0
+  flutter: ">=3.19.0"
 
 dependencies:
   flutter:

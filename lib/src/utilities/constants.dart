@@ -58,8 +58,8 @@ class CachedNetworkAssetImage extends StatelessWidget {
     if (imgPath.startsWith('http')) {
       return CachedNetworkImage(
         imageUrl: imgPath,
-        placeholder: (_, _) => const WallpaperPlaceholder(),
-        errorWidget: (_, _, _) => const WallpaperPlaceholder(),
+        placeholder: (_, __) => const WallpaperPlaceholder(),
+        errorWidget: (_, __, ___) => const WallpaperPlaceholder(),
         fit: fit,
         width: width,
         height: height,
